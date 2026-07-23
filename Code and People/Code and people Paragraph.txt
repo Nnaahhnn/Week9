@@ -1,0 +1,3 @@
+Code and people Paragraph
+
+Being able to communicate your issue clearly can be a massive asset in seeking a resolution. Whether its simply asking google or your classmates in Discord chat. Collaboration helps take the workload and make it much easier to handle. Some can see an issue with code that you may have overlooked and vice versa. Being able to read and understand documentation can help with grasping what you are trying to do. The answer to an issue that has been stopping progress may be clearly described in the documentation provided.

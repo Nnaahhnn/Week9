@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\free4\\OneDrive\\Documents\\VS Projects\\CS120\\Week 9\\Week9_Pathway B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B3D81D8-3017-14C0-41C6-478CDE248DDB}|Week9_Pathway B.vbproj|c:\\users\\free4\\onedrive\\documents\\vs projects\\cs120\\week 9\\week9_pathway b\\mainwindow.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9B3D81D8-3017-14C0-41C6-478CDE248DDB}|Week9_Pathway B.vbproj|solutionrelative:mainwindow.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B3D81D8-3017-14C0-41C6-478CDE248DDB}|Week9_Pathway B.vbproj|c:\\users\\free4\\onedrive\\documents\\vs projects\\cs120\\week 9\\week9_pathway b\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9B3D81D8-3017-14C0-41C6-478CDE248DDB}|Week9_Pathway B.vbproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\free4\\OneDrive\\Documents\\VS Projects\\CS120\\Week 9\\Week9_Pathway B\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\free4\\OneDrive\\Documents\\VS Projects\\CS120\\Week 9\\Week9_Pathway B\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-22T04:27:31.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.vb",
+              "DocumentMoniker": "C:\\Users\\free4\\OneDrive\\Documents\\VS Projects\\CS120\\Week 9\\Week9_Pathway B\\MainWindow.xaml.vb",
+              "RelativeDocumentMoniker": "MainWindow.xaml.vb",
+              "ToolTip": "C:\\Users\\free4\\OneDrive\\Documents\\VS Projects\\CS120\\Week 9\\Week9_Pathway B\\MainWindow.xaml.vb",
+              "RelativeToolTip": "MainWindow.xaml.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-07-22T04:27:23.237Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

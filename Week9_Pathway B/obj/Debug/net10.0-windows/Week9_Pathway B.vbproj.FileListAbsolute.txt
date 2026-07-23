@@ -1,0 +1,20 @@
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\bin\Debug\net10.0-windows\Week9_Pathway B.exe
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\bin\Debug\net10.0-windows\Week9_Pathway B.deps.json
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\bin\Debug\net10.0-windows\Week9_Pathway B.runtimeconfig.json
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\bin\Debug\net10.0-windows\Week9_Pathway B.dll
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\bin\Debug\net10.0-windows\Week9_Pathway B.pdb
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\MainWindow.g.vb
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\Application.g.vb
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\Week9_Pathway B_MarkupCompile.cache
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\Week9_Pathway B_MarkupCompile.lref
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\Week9_Pathway B.g.resources
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\Week9_Pathway B.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\Week9_Pathway B.AssemblyInfoInputs.cache
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\Week9_Pathway B.AssemblyInfo.vb
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\Week9_Pathway B.vbproj.CoreCompileInputs.cache
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\Week9_Pathway B.dll
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\refint\Week9_Pathway B.dll
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\Week9_Pathway B.pdb
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\Week9_Pathway B.genruntimeconfig.cache
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 9\Week9_Pathway B\obj\Debug\net10.0-windows\ref\Week9_Pathway B.dll

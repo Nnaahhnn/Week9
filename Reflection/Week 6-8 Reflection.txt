@@ -1,0 +1,8 @@
+Week 6-8 Reflection
+
+My development process was a bit rocky to say the least. I found myself overthinking at the start only to find that the issues weren't that difficult to resolve. I would say I should develop a plan and tackle the issues as they arise instead of trying to get everything buttoned up before even starting. 
+I would frequently check Discord and see if anyone was having a similar issue or has asked a question I had. I started using the Study section in our homework a lot. I admittedly did not use it very much in the first couple of weeks.
+Being able to communicate your issue clearly can be a massive asset in seeking a resolution. Whether its simply asking google or your classmates in Discord chat. Collaboration helps take the workload and make it much easier to handle. Some can see an issue with code that you may have overlooked and vice versa. Being able to read and understand documentation can help with grasping what you are trying to do. The answer to an issue that has been stopping progress may be clearly described in the documentation provided.
+
+Pathways Comparison
+
