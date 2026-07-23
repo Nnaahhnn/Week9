@@ -6,3 +6,27 @@ Being able to communicate your issue clearly can be a massive asset in seeking a
 
 Pathways Comparison
 
+Week 9 Progress Post
+
+One thing I learned from Weeks 6-8: how to organize my work/assignments in a more streamlined way. 
+
+One source that helped me: 
+The Study section in the homwork
+
+How code connects to people, machines, or documentation:
+Being able to communicate your issue clearly can be a massive asset in seeking a resolution. Whether its simply asking google or your classmates in Discord chat. Collaboration helps take the workload and make it much easier to handle. 
+
+My loops and arrays practice uses:
+- Array: Contains option
+- For...Next: Displays the options
+- For Each: Shows the history of options selected in the session
+- Do...Loop: Shows the menu again after a selection is made
+
+Pathway A text starter project status:
+Completed
+
+Pathway B video tutorial project status:
+Done
+
+Git repo link:
+https://github.com/Nnaahhnn/Week9/tree/main
